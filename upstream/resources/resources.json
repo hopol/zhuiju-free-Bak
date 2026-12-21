@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-21",
   "resources": [
     {
       "id": "duoduo-yingshi",
@@ -2632,6 +2632,50 @@
       "featured_order": 15
     },
     {
+      "id": "btgoogle",
+      "name": "BtGoogle",
+      "url": "https://btgoogle.com/",
+      "category": "magnet_search",
+      "summary": "成人18禁",
+      "summary_short": "成人18禁",
+      "tags": [
+        "磁力",
+        "BT",
+        "18禁"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 5,
+        "speed": 5,
+        "clean": 5,
+        "stable": 5,
+        "ease": 5
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-19",
+        "method": "manual",
+        "notes": "维护者指定五星，仅限成年人。未实测站内内容。"
+      },
+      "source": {
+        "submitted_by": "maintainer",
+        "added_at": "2026-12-19"
+      },
+      "featured": true
+    },
+    {
       "id": "gy4k",
       "name": "4k观影",
       "url": "https://gy4k.top",
@@ -2757,52 +2801,6 @@
         "last_checked": "2026-08-29",
         "method": "manual",
         "notes": "根据用户补充收录：推荐指数 4 星，简介为绿色影视下载；提交状态不作为本项目状态依据，内容来源、版权状态与链接安全性需要持续观察。"
-      },
-      "source": {
-        "submitted_by": "maintainer",
-        "added_at": "2026-08-29"
-      },
-      "featured": true
-    },
-    {
-      "id": "bdflixs",
-      "name": "BD电影首发",
-      "url": "https://www.bdflixs.com/",
-      "category": "magnet_search",
-      "summary": "提供4K蓝光高清电影更新。",
-      "summary_short": "4K蓝光高清电影更新",
-      "tags": [
-        "磁力",
-        "BT",
-        "电影",
-        "4K",
-        "蓝光"
-      ],
-      "access": {
-        "requires_login": false,
-        "free_level": "unknown",
-        "regions": [
-          "GLOBAL"
-        ]
-      },
-      "scores": {
-        "more": 5,
-        "speed": 5,
-        "clean": 5,
-        "stable": 5,
-        "ease": 5
-      },
-      "risks": {
-        "copyright": "high",
-        "safety": "medium",
-        "privacy": "unknown",
-        "payment": "unknown"
-      },
-      "verification": {
-        "status": "caution",
-        "last_checked": "2026-08-29",
-        "method": "manual",
-        "notes": "根据用户补充收录：推荐指数 5 星，简介为4K蓝光高清电影更新；提交状态不作为本项目状态依据，内容来源、版权状态与链接安全性需要持续观察。"
       },
       "source": {
         "submitted_by": "maintainer",
@@ -3530,7 +3528,7 @@
       "featured_order": 1,
       "github": {
         "full_name": "mtvpls/MoonTVPlus",
-        "stars": 3991,
+        "stars": 4035,
         "pushed_at": "2026-12-02T12:23:02Z"
       }
     },
@@ -3580,7 +3578,7 @@
       "featured_order": 2,
       "github": {
         "full_name": "Hiram-Wong/zyfun",
-        "stars": 9235,
+        "stars": 9245,
         "pushed_at": "2026-06-25T14:11:54Z"
       }
     },
@@ -3630,7 +3628,7 @@
       "featured_order": 3,
       "github": {
         "full_name": "Guovin/iptv-api",
-        "stars": 26624,
+        "stars": 26693,
         "pushed_at": "2026-10-14T01:21:43Z"
       }
     },
@@ -3680,8 +3678,8 @@
       "featured_order": 4,
       "github": {
         "full_name": "iptv-org/iptv",
-        "stars": 146703,
-        "pushed_at": "2026-12-14T00:13:57Z"
+        "stars": 147271,
+        "pushed_at": "2026-12-21T00:11:03Z"
       }
     },
     {
@@ -3730,7 +3728,7 @@
       "featured_order": 5,
       "github": {
         "full_name": "fish2018/pansou",
-        "stars": 15584,
+        "stars": 15655,
         "pushed_at": "2026-10-12T06:00:52Z"
       }
     },
@@ -3780,8 +3778,8 @@
       "featured_order": 6,
       "github": {
         "full_name": "jiangrui1994/CloudSaver",
-        "stars": 9520,
-        "pushed_at": "2026-11-21T15:23:55Z"
+        "stars": 9534,
+        "pushed_at": "2026-12-14T13:04:21Z"
       }
     },
     {
@@ -3830,7 +3828,7 @@
       "featured_order": 7,
       "github": {
         "full_name": "Cp0204/quark-auto-save",
-        "stars": 3157,
+        "stars": 3158,
         "pushed_at": "2026-07-09T11:44:49Z"
       }
     },
@@ -3880,7 +3878,7 @@
       "featured_order": 8,
       "github": {
         "full_name": "open-ani/animeko",
-        "stars": 22563,
+        "stars": 22713,
         "pushed_at": "2026-12-13T07:45:26Z"
       }
     },
@@ -3931,8 +3929,8 @@
       "featured_order": 9,
       "github": {
         "full_name": "Predidit/Kazumi",
-        "stars": 46046,
-        "pushed_at": "2026-12-13T11:28:13Z"
+        "stars": 46609,
+        "pushed_at": "2026-12-19T04:56:09Z"
       }
     },
     {
@@ -3982,7 +3980,7 @@
       "featured_order": 10,
       "github": {
         "full_name": "MoonTechLab/Selene",
-        "stars": 2688,
+        "stars": 2687,
         "pushed_at": "2026-05-25T10:26:26Z"
       }
     },
@@ -4034,8 +4032,8 @@
       "featured_order": 11,
       "github": {
         "full_name": "fish2018/webhtv",
-        "stars": 2027,
-        "pushed_at": "2026-12-13T17:15:49Z"
+        "stars": 2049,
+        "pushed_at": "2026-12-20T16:01:19Z"
       }
     },
     {
@@ -4086,8 +4084,8 @@
       "featured_order": 12,
       "github": {
         "full_name": "Silent1566/webhtv",
-        "stars": 878,
-        "pushed_at": "2026-12-13T17:29:53Z"
+        "stars": 900,
+        "pushed_at": "2026-12-20T16:05:14Z"
       }
     },
     {
@@ -4536,7 +4534,7 @@
       "featured": true,
       "github": {
         "full_name": "sky22333/sky-tv",
-        "stars": 152,
+        "stars": 155,
         "pushed_at": "2026-10-03T04:30:08Z"
       }
     },
@@ -4588,8 +4586,8 @@
       "featured_order": 14,
       "github": {
         "full_name": "FongMi/TV",
-        "stars": 11088,
-        "pushed_at": "2026-12-11T00:30:30Z"
+        "stars": 11176,
+        "pushed_at": "2026-12-20T16:20:14Z"
       }
     },
     {
@@ -5309,8 +5307,8 @@
       "featured": true,
       "github": {
         "full_name": "czy0729/Bangumi",
-        "stars": 6341,
-        "pushed_at": "2026-12-13T15:48:57Z"
+        "stars": 6363,
+        "pushed_at": "2026-12-19T12:26:58Z"
       }
     },
     {
@@ -5697,8 +5695,8 @@
       "featured": true,
       "github": {
         "full_name": "buhanzhe/NativeWasmTv",
-        "stars": 600,
-        "pushed_at": "2026-12-11T10:11:37Z"
+        "stars": 648,
+        "pushed_at": "2026-12-18T09:52:06Z"
       }
     },
     {
@@ -5746,8 +5744,8 @@
       "featured": true,
       "github": {
         "full_name": "qfw66/xiugou-tv",
-        "stars": 637,
-        "pushed_at": "2026-12-12T15:42:42Z"
+        "stars": 681,
+        "pushed_at": "2026-12-20T17:39:55Z"
       }
     },
     {
@@ -5919,8 +5917,8 @@
       "featured": true,
       "github": {
         "full_name": "incldue/CineFlow",
-        "stars": 622,
-        "pushed_at": "2026-12-05T11:10:12Z"
+        "stars": 635,
+        "pushed_at": "2026-12-17T14:13:38Z"
       }
     },
     {
@@ -5966,8 +5964,8 @@
       "featured": true,
       "github": {
         "full_name": "laoma528/ProdClub",
-        "stars": 326,
-        "pushed_at": "2026-12-13T13:05:21Z"
+        "stars": 380,
+        "pushed_at": "2026-12-20T13:01:09Z"
       }
     },
     {
@@ -6056,8 +6054,8 @@
       "featured": true,
       "github": {
         "full_name": "upchr/meow",
-        "stars": 41,
-        "pushed_at": "2026-12-13T23:55:26Z"
+        "stars": 78,
+        "pushed_at": "2026-12-20T09:52:39Z"
       }
     },
     {
@@ -6192,6 +6190,48 @@
       "source": {
         "submitted_by": "@zuixindizhi001",
         "added_at": "2026-12-11"
+      },
+      "featured": true
+    },
+    {
+      "id": "juxiaoman-com-77",
+      "name": "剧小满",
+      "url": "https://juxiaoman.com/",
+      "category": "online_video",
+      "summary": "AI短剧漫剧全集免费在线看",
+      "summary_short": "AI短剧漫剧全集免费在线看",
+      "tags": [
+        "在线影视"
+      ],
+      "access": {
+        "requires_login": false,
+        "free_level": "unknown",
+        "regions": [
+          "GLOBAL"
+        ]
+      },
+      "scores": {
+        "more": 4,
+        "speed": 4,
+        "clean": 4,
+        "stable": 4,
+        "ease": 4
+      },
+      "risks": {
+        "copyright": "high",
+        "safety": "medium",
+        "privacy": "unknown",
+        "payment": "unknown"
+      },
+      "verification": {
+        "status": "caution",
+        "last_checked": "2026-12-12",
+        "method": "manual",
+        "notes": "维护者 @laoma528 已通过 ok 确认收录。 测试信息：2026-12-12，中国大陆。 提交者风险说明：现140部1623集，每日更新。本人是该站运营方，特此披露推广/利益关系。网站免费在线观看、手机打开即看，无需下载App；广告、跳转、隐私、版权与支付情况请维护者实测核验。联系邮箱：kf@juxiaoman.com"
+      },
+      "source": {
+        "submitted_by": "@marksixdata",
+        "added_at": "2026-12-18"
       },
       "featured": true
     }
